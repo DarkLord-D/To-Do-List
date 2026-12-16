@@ -1,1 +1,0 @@
-{"$schema":"../gen/schemas/desktop-schema.json","identifier":"default","description":"Default permissions for To Do List","windows":["main"],"permissions":["core:default"]}
